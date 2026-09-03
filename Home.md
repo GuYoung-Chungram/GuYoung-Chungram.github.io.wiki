@@ -7,7 +7,7 @@ Welcome to the GuYoung-Chungram.github.io wiki!
 - [프로젝트 소개](프로젝트-소개)
 - [개발 환경 설정](개발-환경-설정)
 - [실행 방법](실행방법)
-- [API 문서](API 문서)
+- [API 문서](API문서)
 - [배포 가이드](배포-가이드)
 - [기능 명세](기능-명세)
 - [FAQ](FAQ)
